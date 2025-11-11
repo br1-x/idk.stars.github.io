@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#f5f5f5"/>
+  
+  <!-- Decorative waves -->
+  <path d="M0 350 Q200 300 400 350 T800 350 V400 H0 Z" fill="#0088cc" opacity="0.1"/>
+  <path d="M0 370 Q200 320 400 370 T800 370 V400 H0 Z" fill="#0088cc" opacity="0.15"/>
+
+  <!-- Step 1: Phone Number -->
+  <g transform="translate(160, 200)">
+    <circle cx="0" cy="0" r="15" fill="#0088cc"/>
+    <text x="0" y="5" font-family="Arial" font-size="14" fill="white" text-anchor="middle">1</text>
+    
+    <!-- Phone icon -->
+    <rect x="-25" y="-40" width="50" height="80" rx="5" fill="none" stroke="#0088cc" stroke-width="2"/>
+    <text x="0" y="-15" font-family="Arial" font-size="20" fill="#0088cc" text-anchor="middle">📱</text>
+    <text x="0" y="60" font-family="Arial" font-size="12" fill="#444" text-anchor="middle">Phone Number</text>
+  </g>
+
+  <!-- Step 2: Verification Code -->
+  <g transform="translate(320, 200)">
+    <circle cx="0" cy="0" r="15" fill="#0088cc"/>
+    <text x="0" y="5" font-family="Arial" font-size="14" fill="white" text-anchor="middle">2</text>
+    
+    <!-- Code verification icon -->
+    <rect x="-25" y="-40" width="50" height="80" rx="5" fill="none" stroke="#0088cc" stroke-width="2"/>
+    <text x="0" y="-15" font-family="Arial" font-size="16" fill="#0088cc" text-anchor="middle">🔑</text>
+    <text x="0" y="60" font-family="Arial" font-size="12" fill="#444" text-anchor="middle">Verify Code</text>
+  </g>
+
+  <!-- Step 3: Profile Info -->
+  <g transform="translate(480, 200)">
+    <circle cx="0" cy="0" r="15" fill="#0088cc"/>
+    <text x="0" y="5" font-family="Arial" font-size="14" fill="white" text-anchor="middle">3</text>
+    
+    <!-- Profile icon -->
+    <circle cx="0" cy="-20" r="15" fill="none" stroke="#0088cc" stroke-width="2"/>
+    <path d="M-20,15 Q-20,35 0,35 T20,15" fill="none" stroke="#0088cc" stroke-width="2"/>
+    <text x="0" y="60" font-family="Arial" font-size="12" fill="#444" text-anchor="middle">Profile Info</text>
+  </g>
+
+  <!-- Step 4: Complete -->
+  <g transform="translate(640, 200)">
+    <circle cx="0" cy="0" r="15" fill="#0088cc"/>
+    <text x="0" y="5" font-family="Arial" font-size="14" fill="white" text-anchor="middle">4</text>
+    
+    <!-- Telegram logo -->
+    <circle cx="0" cy="-20" r="25" fill="#0088cc"/>
+    <path d="M-12,-25 L17,-20 L-12,-15 L-7,-20 Z" fill="white"/>
+    <text x="0" y="60" font-family="Arial" font-size="12" fill="#444" text-anchor="middle">Start Chatting</text>
+  </g>
+
+  <!-- Connecting lines -->
+  <path d="M175,200 H305" stroke="#0088cc" stroke-width="2" stroke-dasharray="5,5"/>
+  <path d="M335,200 H465" stroke="#0088cc" stroke-width="2" stroke-dasharray="5,5"/>
+  <path d="M495,200 H625" stroke="#0088cc" stroke-width="2" stroke-dasharray="5,5"/>
+
+  <!-- Title -->
+  <text x="400" y="100" font-family="Arial" font-weight="bold" font-size="24" fill="#0088cc" text-anchor="middle">Create Telegram Account</text>
+  <text x="400" y="130" font-family="Arial" font-size="16" fill="#666" text-anchor="middle">Step-by-Step Guide</text>
+</svg>

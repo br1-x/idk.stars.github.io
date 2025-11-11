@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <!-- Simple gradient background -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#31A7E0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0088CC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#005580;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg-gradient)" />
+  
+  <!-- Decorative waves -->
+  <path d="M0,450 C200,480 400,420 600,450 C800,480 1000,420 1200,450 L1200,630 L0,630 Z" 
+        fill="#ffffff" fill-opacity="0.1" />
+  <path d="M0,500 C300,470 600,530 900,500 C1050,485 1150,515 1200,500 L1200,630 L0,630 Z" 
+        fill="#ffffff" fill-opacity="0.05" />
+  
+  <!-- Network pattern -->
+  <g stroke="#ffffff" stroke-opacity="0.15" stroke-width="1">
+    <path d="M100,100 L300,150 L500,80 L700,200 L900,120 L1100,180" />
+    <path d="M50,200 L250,180 L450,220 L650,150 L850,190 L1150,160" />
+    <path d="M150,300 L350,250 L550,280 L750,240 L950,270 L1100,230" />
+  </g>
+  
+  <!-- Telegram Logo -->
+  <g transform="translate(120, 185)">
+    <!-- Logo circle -->
+    <circle cx="100" cy="100" r="80" fill="#ffffff"/>
+    <!-- Paper plane -->
+    <path d="M65,95 L155,65 L145,85 L105,120 L85,155 Z" fill="#0088CC"/>
+    <!-- Motion lines -->
+    <path d="M160,60 L180,50 M165,70 L185,60 M170,80 L190,70" 
+          stroke="#0088CC" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Growth Arrow -->
+  <g transform="translate(400, 100)">
+    <!-- Arrow shadow -->
+    <path d="M55,305 L655,305 L655,285 L725,320 L655,355 L655,335 L55,335 Z" 
+          fill="#000000" fill-opacity="0.1" />
+    <!-- Main arrow -->
+    <path d="M50,300 L650,300 L650,280 L720,315 L650,350 L650,330 L50,330 Z" 
+          fill="#ffffff" fill-opacity="0.9" />
+    
+    <!-- User Icons -->
+    <g transform="translate(100, 290)">
+      <circle cx="0" cy="0" r="15" fill="#0088CC"/>
+      <path d="M-8,-5 A10,10 0 0,1 8,-5 L0,5 Z" fill="#ffffff"/>
+    </g>
+    <g transform="translate(250, 290)">
+      <circle cx="0" cy="0" r="16" fill="#0088CC"/>
+      <path d="M-8,-5 A10,10 0 0,1 8,-5 L0,5 Z" fill="#ffffff"/>
+    </g>
+    <g transform="translate(400, 290)">
+      <circle cx="0" cy="0" r="17" fill="#0088CC"/>
+      <path d="M-8,-5 A10,10 0 0,1 8,-5 L0,5 Z" fill="#ffffff"/>
+    </g>
+    <g transform="translate(550, 290)">
+      <circle cx="0" cy="0" r="18" fill="#0088CC"/>
+      <path d="M-8,-5 A10,10 0 0,1 8,-5 L0,5 Z" fill="#ffffff"/>
+    </g>
+  </g>
+  
+  <!-- Stats Icons -->
+  <g transform="translate(900, 200)">
+    <!-- Chart Icon -->
+    <g>
+      <rect x="0" y="0" width="40" height="60" fill="none" stroke="#ffffff" stroke-width="4"/>
+      <path d="M5,45 L15,25 L25,35 L35,15" stroke="#ffffff" stroke-width="4" fill="none"/>
+    </g>
+    
+    <!-- Users Icon -->
+    <g transform="translate(0, 100)">
+      <circle cx="20" cy="15" r="15" fill="#ffffff"/>
+      <path d="M12,10 A10,10 0 0,1 28,10 L20,20 Z" fill="#0088CC"/>
+    </g>
+    
+    <!-- Growth Icon -->
+    <g transform="translate(0, 200)">
+      <path d="M0,40 L20,20 L40,40" stroke="#ffffff" stroke-width="4" fill="none"/>
+      <path d="M20,40 L20,0" stroke="#ffffff" stroke-width="4" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Decorative Elements -->
+  <g fill="#ffffff" fill-opacity="0.3">
+    <circle cx="100" cy="100" r="4" />
+    <circle cx="1100" cy="100" r="4" />
+    <circle cx="200" cy="500" r="4" />
+    <circle cx="1000" cy="500" r="4" />
+    <circle cx="300" cy="150" r="3" />
+    <circle cx="900" cy="450" r="3" />
+    <circle cx="150" cy="400" r="2" />
+    <circle cx="1050" cy="200" r="2" />
+  </g>
+
+  <!-- Additional Network Lines -->
+  <g stroke="#ffffff" stroke-opacity="0.1" stroke-width="1">
+    <path d="M200,100 C400,150 600,50 800,100" />
+    <path d="M100,200 C300,250 500,150 700,200" />
+    <path d="M300,300 C500,350 700,250 900,300" />
+  </g>
+</svg>

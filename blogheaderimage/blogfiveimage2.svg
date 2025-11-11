@@ -1,0 +1,79 @@
+<svg viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="400" fill="#f5f5f5"/>
+  
+  <!-- Abstract circuit pattern background -->
+  <path d="M0 200 L1200 200" stroke="#e0e0e0" stroke-width="1" fill="none"/>
+  <path d="M100 0 L100 400" stroke="#e0e0e0" stroke-width="1" fill="none"/>
+  <path d="M300 0 L300 400" stroke="#e0e0e0" stroke-width="1" fill="none"/>
+  <path d="M500 0 L500 400" stroke="#e0e0e0" stroke-width="1" fill="none"/>
+  <path d="M700 0 L700 400" stroke="#e0e0e0" stroke-width="1" fill="none"/>
+  <path d="M900 0 L900 400" stroke="#e0e0e0" stroke-width="1" fill="none"/>
+  <path d="M1100 0 L1100 400" stroke="#e0e0e0" stroke-width="1" fill="none"/>
+
+  <!-- Process Steps -->
+  <!-- Step 1: BotFather -->
+  <circle cx="200" cy="200" r="60" fill="#0088cc"/>
+  <text x="200" y="190" font-family="Arial" font-size="12" fill="white" text-anchor="middle">STEP 1</text>
+  <text x="200" y="210" font-family="Arial" font-size="12" fill="white" text-anchor="middle">BotFather</text>
+
+  <!-- Step 2: API Token -->
+  <circle cx="400" cy="200" r="60" fill="#00acc1"/>
+  <text x="400" y="190" font-family="Arial" font-size="12" fill="white" text-anchor="middle">STEP 2</text>
+  <text x="400" y="210" font-family="Arial" font-size="12" fill="white" text-anchor="middle">API Token</text>
+
+  <!-- Step 3: Code Setup -->
+  <circle cx="600" cy="200" r="60" fill="#00897b"/>
+  <text x="600" y="190" font-family="Arial" font-size="12" fill="white" text-anchor="middle">STEP 3</text>
+  <text x="600" y="210" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Code Setup</text>
+
+  <!-- Step 4: Implementation -->
+  <circle cx="800" cy="200" r="60" fill="#43a047"/>
+  <text x="800" y="190" font-family="Arial" font-size="12" fill="white" text-anchor="middle">STEP 4</text>
+  <text x="800" y="210" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Implementation</text>
+
+  <!-- Step 5: Deployment -->
+  <circle cx="1000" cy="200" r="60" fill="#7cb342"/>
+  <text x="1000" y="190" font-family="Arial" font-size="12" fill="white" text-anchor="middle">STEP 5</text>
+  <text x="1000" y="210" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Deployment</text>
+
+  <!-- Connecting Arrows -->
+  <path d="M270 200 L330 200" stroke="#0088cc" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M470 200 L530 200" stroke="#0088cc" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M670 200 L730 200" stroke="#0088cc" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M870 200 L930 200" stroke="#0088cc" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+
+  <!-- Arrow Marker Definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#0088cc"/>
+    </marker>
+  </defs>
+
+  <!-- Icons in Each Step -->
+  <!-- BotFather Icon -->
+  <path d="M185 180 L215 180 M200 180 L200 220" stroke="white" stroke-width="2"/>
+  
+  <!-- API Token Icon -->
+  <rect x="385" y="185" width="30" height="15" fill="white" opacity="0.8"/>
+  <text x="400" y="196" font-family="monospace" font-size="10" fill="#00acc1" text-anchor="middle">API</text>
+
+  <!-- Code Setup Icon -->
+  <text x="600" y="230" font-family="monospace" font-size="16" fill="white" text-anchor="middle">{ }</text>
+  
+  <!-- Implementation Icon -->
+  <g transform="translate(800, 200)">
+    <rect x="-15" y="-15" width="30" height="30" fill="white" opacity="0.3"/>
+    <path d="M-10 0 L10 0 M0 -10 L0 10" stroke="white" stroke-width="2"/>
+  </g>
+
+  <!-- Deployment Icon -->
+  <path d="M985 185 L1015 185 L1000 215 Z" fill="white" opacity="0.8"/>
+
+  <!-- Decorative Elements -->
+  <circle cx="200" cy="300" r="5" fill="#0088cc" opacity="0.5"/>
+  <circle cx="400" cy="100" r="5" fill="#00acc1" opacity="0.5"/>
+  <circle cx="600" cy="300" r="5" fill="#00897b" opacity="0.5"/>
+  <circle cx="800" cy="100" r="5" fill="#43a047" opacity="0.5"/>
+  <circle cx="1000" cy="300" r="5" fill="#7cb342" opacity="0.5"/>
+</svg>
